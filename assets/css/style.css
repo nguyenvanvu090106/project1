@@ -6,4 +6,156 @@ html {
 }
 body {
   font-size: 1.6rem; /*16px*/
+  font-family: 'Poppins', sans-serif;
+}
+/* header */
+a {
+  text-decoration: none;
+}
+.btn {
+  color: white;
+  font-size: 1.6rem;
+  display: inline-block;
+  min-width: 118px;
+  padding: 11px 16px;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 24.5px;
+  background: #928181d1;
+}
+.main-content {
+  width: 1170px;
+  max-width: calc(100% - 48px);
+  margin-left: auto;
+  margin-right: auto;
+}
+#logo {
+  width: 85px;
+  height: 34px;
+}
+.header {
+  background: pink;
+}
+.header.fixed {
+  position: sticky;
+  top: -28px;
+  z-index: 1;
+}
+.header .body-header {
+  display: flex;
+  align-items: center;
+  padding: 36px 0 8px;
+}
+.nav {
+  margin-left: auto;
+}
+.nav ul {
+  display: flex;
+}
+.nav a {
+  position: relative;
+  font-weight: 400;
+  font-style: Regular;
+  color: #5f5b53;
+  padding: 8px 21px;
+}
+.nav li.active a,
+.nav a:hover {
+  color: #171100;
+  text-shadow: 1px 0 0 currentColor;
+}
+.nav li.active a::after {
+  position: absolute;
+  left: 21px;
+  bottom: 6px;
+  content: '';
+  display: block;
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  background: #171100;
+  margin-top: 6px;
+}
+.btn-sign-up {
+  min-width: 144px;
+}
+.header .action {
+  margin-left: 49px;
+}
+/* hero */
+.hero {
+  padding: 56px 0 65px;
+}
+.hero .main-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffcf4;
+}
+.hero .hero-left {
+  width: 570px;
+  height: 685px;
+  opacity: 1;
+  position: relative;
+  padding-right: 100px;
+}
+
+.hero .hero-left .image {
+  width: 470px;
+  height: 685px;
+  border-radius: 20px;
+}
+.hero .hero-card {
+  width: 270px;
+  height: 244px;
+  opacity: 1;
+  background: #ffffff;
+  box-shadow: 0px 16px 32px 0px #e9e2e20d;
+  border-radius: 24px;
+  position: absolute;
+  right: 0;
+  bottom: 30px;
+}
+.hero .item {
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.hero .card .item .hero-logo {
+  width: 48px;
+  height: 48px;
+}
+/* hero--right */
+.hero .hero-right {
+  width: 470px;
+  height: 558px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+}
+.hero .hero-right .title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  letter-spacing: -2%;
+  width: 470;
+  height: 204;
+  opacity: 1;
+  margin-bottom: 30px;
+}
+.hero .hero-right .desc {
+  width: 470px;
+  height: 90px;
+  opacity: 1;
+  top: -10px;
+  left: 114px;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
 }
